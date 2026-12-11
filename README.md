@@ -1,242 +1,79 @@
-# 👋 Hi, I'm Umang Arora
+# Hi, I'm Umang Kumar Arora 👋
 
-### CSE (Data Science) @ PEC Chandigarh | Data Science • ML • Backend • Full Stack • DSA
+CSE (Data Science) at Punjab Engineering College, Chandigarh
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7C948&center=true&vCenter=true&width=700&lines=Data+Science+%7C+Machine+Learning;Backend+%7C+Full+Stack+Development;DSA+%7C+Competitive+Programming;Building+Projects+%26+Learning+Every+Day" />
-</p>
+I build full-stack applications and work with machine learning in Python. My major project, Campus Connect, helps students find their way around campus, discover events and keep up with college life.
 
----
+🌐 Portfolio · LinkedIn · Email (mailto:aroraumang70@gmail.com)
 
-## 🚀 About Me
+Selected projects (#selected-projects) · GitHub activity (#github-activity) · Skills (#skills)
 
-- 🎓 CSE (Data Science) student at **Punjab Engineering College, Chandigarh**
-- 🤖 Interested in **Data Science, Machine Learning & AI**
-- ⚙️ Building with **Backend & Full Stack technologies**
-- 🧠 Practicing **DSA & Problem Solving**
-- 🚀 Participating in **Hackathons & Open Source**
-- 🌱 Currently learning **Advanced DSA, ML & Backend Development**
-- 💡 I enjoy turning ideas into practical projects
+## Selected projects
 
----
+### 🎓 Campus Connect
 
-## 🛠️ Tech Stack
+A new student can open the orientation schedule and use the map to find their next session. After orientation, the same app gives them a place to check the canteen menu, buy or sell used items, and find out which clubs are hosting events.
 
-### 👨‍💻 Languages
+Stack · React Vite JavaScript · Progressive Web App
+<details>
+<summary><strong>Explore Campus Connect</strong></summary>
 
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css" />
-</p>
+| Student need | Feature |
+|---|---|
+| Find a venue during orientation | Campus map and orientation schedule |
+| See what's happening today | Student dashboard, announcements and canteen menu |
+| Meet people on campus | Campus chat, clubs and events |
+| Buy or sell an item | Student marketplace |
 
-### 🤖 Data Science & ML
+</details>
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
-</p>
+| More projects | What they do | Stack or focus |
+|---|---|---|
+| Civora / JanSetu AI | Brings incident reporting, emergency SOS and route assistance together with dashboards for public officials. | Computer vision, backend development |
+| BITKaun | Explores how AI can assist judges with evaluation workflows. | Python, FastAPI |
+| VeriClaim AI | Explores automated claim verification with machine learning. | Python, ML |
+| NeoTrain | Combines backend services and data handling for an AI application. | FastAPI, MongoDB, Python |
 
-`NumPy` • `Pandas` • `Scikit-learn` • `Matplotlib` • `Jupyter` • `Kaggle`
+View project details ↗ · Browse my repositories ↗
 
-### ⚙️ Backend
+## GitHub activity
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,php,laravel" />
-</p>
+Public commits indexed by GitHub
 
-`REST APIs` • `Authentication` • `Backend Architecture`
+### Contribution calendar
 
-### 🌐 Full Stack
+Green heatmap showing my daily GitHub contributions over the past year
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb,postgres" />
-</p>
+Each square represents one day. Darker green means more contributions. Select the calendar to explore individual dates on GitHub.
 
-### 🗄️ Databases & Tools
+### Recent activity
 
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,git,github,docker,linux,vscode" />
-</p>
+Line graph of my recent daily GitHub contributions
+<details>
+<summary><strong>View contribution totals, streaks and commit history</strong></summary>
 
----
+Total contributions, current streak and longest streak
 
-# 🚀 Featured Projects
+The Public commits badge counts commits indexed by GitHub Search under my account. The calendar also includes activity such as pull requests and issues.
 
-### 🏫 Campus Connect
-**Major Project**
+Browse public commits ↗ · Browse pull requests ↗
+</details>
 
-A student companion platform designed to centralize college life.
+## Skills
 
-`React` `Vite` `JavaScript` `Backend` `PWA`
+Python, C++, JavaScript, React, FastAPI, PostgreSQL, PyTorch and Docker
 
-Features include:
+| Area | Skills from my portfolio |
+|---|---|
+| AI applications | Large language models, RAG, prompt engineering, AI agents, LangChain, LangGraph, Gemini API, Google ADK |
+| Machine learning | Feature engineering, predictive modelling, model training and evaluation, computer vision, scikit-learn, PyTorch, TensorFlow, Keras |
+| Data science | Python, SQL, pandas, NumPy, Matplotlib, Seaborn, data visualization and storytelling |
+| Full stack | JavaScript, React, Node.js, Express, FastAPI, PostgreSQL, MongoDB, Firebase |
+| Developer tools | GitHub, Docker, Jupyter Notebook, Google Colab |
+| Computer science | C++, object-oriented programming, data structures, algorithms and competitive programming |
 
-- 📚 Student dashboard
-- 🛒 Campus marketplace
-- 🍔 Canteen menu
-- 💬 Campus chat
-- 🎉 Clubs & events
-- 📢 Campus announcements
-- 🗺️ Orientation map
-- 📅 Orientation schedule
+Explore my interactive skills map ↗
 
----
+## Beyond projects
 
-### 🏙️ Civora / JanSetu AI
-
-AI-powered Smart City / civic technology platform.
-
-`AI` `Computer Vision` `Backend` `Smart City`
-
-Focus areas:
-
-- 🚨 Emergency SOS
-- 📹 CCTV intelligence
-- 🛣️ Route assistance
-- 👮 Incident reporting
-- 🏙️ Government dashboards
-- 🔐 Public safety
-
----
-
-### 🤖 NeoTrain
-
-AI / full-stack project involving backend services and data-driven functionality.
-
-`FastAPI` `MongoDB` `Python` `AI`
-
----
-
-### ⚖️ BITKaun
-
-AI-assisted platform focused on automated evaluation and judging workflows.
-
-`Python` `FastAPI` `AI` `Backend`
-
----
-
-### 🛡️ VeriClaim AI
-
-AI-focused project exploring automated claim verification and intelligent processing.
-
-`Python` `ML` `AI`
-
----
-
-## 🧠 DSA & Problem Solving
-
-Currently focusing on:
-
-- Arrays
-- Strings
-- Binary Search
-- Linked Lists
-- Stack & Queue
-- Recursion
-- Trees
-- Graphs
-- Hashing
-- Heaps
-- Dynamic Programming
-
-### 💻 Competitive Programming
-
-Practicing regularly on:
-
-<p>
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-</p>
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=umang24-cyber&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umang24-cyber&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>
-
----
-
-# 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=umang24-cyber&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umang24-cyber&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=umang24-cyber&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
-</p>
-
----
-
-# 🟩 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umang24-cyber&bg_color=0d1117&color=ffffff&line=58a6ff&point=ffffff&area=true&hide_border=true" />
-</p>
-
----
-
-# 📅 My GitHub Activity
-
-<p align="center">
-
-![GitHub last commit](https://img.shields.io/github/last-commit/umang24-cyber/umang24-cyber?style=for-the-badge)
-
-![Profile views](https://komarev.com/ghpvc/?username=umang24-cyber&style=for-the-badge&color=blue)
-
-</p>
-
----
-
-# ⚡ Currently
-
-```text
-🎓 Studying       → CSE (Data Science) @ PEC Chandigarh
-🤖 Exploring      → Machine Learning & AI
-⚙️ Building       → Backend & Full Stack Applications
-🧠 Practicing     → DSA & Problem Solving
-🚀 Participating  → Hackathons & Open Source
-📚 Learning       → Every Day
-
----
-
-# 🤝 Open Source & Communities
-
-- 🌍 Open-source contributor
-- 🚀 Hackathon participant
-- 💻 GSSoC contributor
-- 🏆 Smart India Hackathon participant
-- 🧑‍💻 Developer community projects
-- 📚 Continuous learning & collaboration
-
----
-
-# 🎯 Current Learning Path
-
-```text
-Data Science
-      ↓
-Machine Learning
-      ↓
-Backend Engineering
-      ↓
-Full Stack Development
-      ↓
-AI / ML Engineering
+I practise DSA on LeetCode and CodeChef, with a current focus on trees, graphs and dynamic programming. I've also participated in Smart India Hackathon and contributed through GirlScript Summer of Code.
